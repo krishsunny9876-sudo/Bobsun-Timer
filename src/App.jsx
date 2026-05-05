@@ -70,7 +70,7 @@ function App() {
           placeholder="Task Name"
           ref={new_focusValue} />
 
-        <button className="btn btn2" onClick={addFocus}>Add Focus</button>
+        <button className="btn btn2" onClick={addFocus}>Add Task</button>
         <div className={existingData.length > 0 ? 'tasksArea' : 'nonVisible'}>
           <h3 style={{ color: "black" }}>Tasks :</h3>
           {existingData.map((name) => {
